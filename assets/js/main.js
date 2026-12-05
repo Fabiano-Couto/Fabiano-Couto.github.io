@@ -8,8 +8,8 @@
 
   var TEXT = {
     en: {
-      title: 'Fabiano Couto | Data & Systems Analyst',
-      description: 'Fabiano Couto, Data and Systems Analyst for large companies and industries in Brazil. SQL, Oracle and Sankhya ERP. 20 years at TV Gazeta, hands-on work and long-term commitment.',
+      title: 'Fabiano Couto | Data, Systems & Support Analyst',
+      description: 'Fabiano Couto, Data and Systems Analyst and Client Support for large companies and industries in Brazil. SQL, Oracle and Sankhya ERP. 20 years at TV Gazeta, UMass ESL & GED, and long-term commitment.',
       copied: 'E-mail copied.',
       copyFail: 'Could not copy. The address is fcoutopereira@live.com',
       menuOpen: 'Open menu',
@@ -18,8 +18,8 @@
       toLight: 'Switch to light theme'
     },
     pt: {
-      title: 'Fabiano Couto | Analista de Dados e de Sistemas',
-      description: 'Fabiano Couto, Analista de Dados e de Sistemas para grandes empresas e indústrias do Brasil. SQL, Oracle e ERP Sankhya. 20 anos na TV Gazeta, trabalho manual e compromisso de longo prazo.',
+      title: 'Fabiano Couto | Analista de Dados, Sistemas e Suporte',
+      description: 'Fabiano Couto, Analista de Dados, Sistemas e Suporte para grandes empresas e indústrias do Brasil. SQL, Oracle e ERP Sankhya. 20 anos na TV Gazeta, UMass (ESL e GED) e compromisso de longo prazo.',
       copied: 'E-mail copiado.',
       copyFail: 'Não deu para copiar. O endereço é fcoutopereira@live.com',
       menuOpen: 'Abrir menu',

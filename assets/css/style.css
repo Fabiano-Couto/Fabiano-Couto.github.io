@@ -368,7 +368,7 @@ p { margin: 0; text-wrap: pretty; }
 
 /* commitment: tenure at each employer, oldest first; 20 years carries accent */
 #commitment .section-head p { text-wrap: pretty; }
-.tenure { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr 1.25fr 1fr; gap: 16px; }
+.tenure { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1.25fr 1fr; gap: 16px; }
 .tenure-item {
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg);
   padding: 24px; display: flex; flex-direction: column; min-width: 0;
@@ -389,7 +389,7 @@ p { margin: 0; text-wrap: pretty; }
 .tenure-hi { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
 .tenure-hi .tenure-num, .tenure-hi .tenure-num small { color: var(--accent-ink); }
 .tenure-hi .tenure-what { color: color-mix(in srgb, var(--accent-ink) 80%, transparent); }
-.tenure-now .tenure-num { display: flex; align-items: flex-end; font-size: clamp(2rem, 3.4vw, 2.8rem); line-height: 1.1; letter-spacing: -0.03em; }
+.tenure-now .tenure-num { display: flex; align-items: baseline; flex-wrap: wrap; font-size: clamp(2rem, 3.4vw, 2.8rem); line-height: 1.1; letter-spacing: -0.03em; }
 
 .values { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 56px; margin-top: 56px; }
 .value { position: relative; padding-top: 22px; }
@@ -493,7 +493,7 @@ p { margin: 0; text-wrap: pretty; }
   .step { padding: 20px; }
   .step:nth-child(1) { margin-top: 96px; }
   .step:nth-child(2) { margin-top: 48px; }
-  .tenure { grid-template-columns: 1fr 1fr; }
+  .tenure { grid-template-columns: 1fr; }
   .values { gap: 0 32px; }
 }
 @media (max-width: 767px) {
